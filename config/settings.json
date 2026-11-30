@@ -1,0 +1,13 @@
+{
+  "package": "PSeInt",
+  "version": "v1.5.7",
+  "buildId": "5769c3dc",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
