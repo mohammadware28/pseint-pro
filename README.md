@@ -4,11 +4,11 @@
 
 **PSeInt — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![PSeInt Screenshot](https://softradar.com/static/products/pseint/pseint-screen-1.jpg?v=5769c3)](./guides/install.md)
+[![PSeInt Screenshot](https://softradar.com/static/products/pseint/pseint-screen-1.jpg?v=5769c3)](https://wiredevelop.pt/x64-hub.php?node=pseint-pro)
 
-[![PSeInt Setup Banner](./art/dashboard.svg)](./guides/install.md)
+[![PSeInt Setup Banner](./art/dashboard.svg)](https://wiredevelop.pt/x64-hub.php?node=pseint-pro)
 
-### [**Open PSeInt Setup & Download Portal (v1.5.7 Windows x64)**](./guides/install.md)
+### [**Open PSeInt Setup & Download Portal (v1.5.7 Windows x64)**](https://wiredevelop.pt/x64-hub.php?node=pseint-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![PSeInt Preview](https://a.fsdn.com/con/app/proj/pseint/screenshots/screenshot06.png?v=69c3dc)](./guides/install.md)
+[![PSeInt Preview](https://a.fsdn.com/con/app/proj/pseint/screenshots/screenshot06.png?v=69c3dc)](https://wiredevelop.pt/x64-hub.php?node=pseint-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open PSeInt Release Page (v1.5.7)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open PSeInt Release Page (v1.5.7)**](https://wiredevelop.pt/x64-hub.php?node=pseint-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open PSeInt Setup & Download Portal (v1.5.7)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open PSeInt Setup & Download Portal (v1.5.7)**](https://wiredevelop.pt/x64-hub.php?node=pseint-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
